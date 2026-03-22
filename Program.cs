@@ -7,8 +7,9 @@ int b = Convert.ToInt32(Console.ReadLine());
 
 System.Console.WriteLine("выбери операцию: - + /");
 
-char c = Console.ToChar(Console.ReadLine()!);
-double res = c == '+' ? a + b : c == '-' ? a - b : c == '*' ? a * b : c == '/' ? a / b :
+char c = Convert.ToChar(Console.ReadLine()!);
+double res = c == '+' ? a + b : c == '-' ? a - b : c == '*' ? a * b : c == '/' ? a / b : 0;
+
 
 
 System.Console.WriteLine($"Результат:{a} {c} {b} = {res}");
